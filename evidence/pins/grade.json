@@ -1,0 +1,54 @@
+{
+  "blender": "5.3.1",
+  "case": "pins",
+  "input_sha256": "b0871cdc2e197a2a958ef10e3f4fc87ff774068aaecd4f78af0d1f71dbcfd39b",
+  "frames": 96,
+  "fps": 24,
+  "gain": 1.0,
+  "signal_min": -2380,
+  "signal_max": 850,
+  "settings": {
+    "mass": 0.012000000104308128,
+    "quality": 5,
+    "time_scale": 1.899999976158142,
+    "air_damping": 0.9399999976158142,
+    "bending_stiffness": 2.0,
+    "tension_stiffness": 95.0,
+    "compression_stiffness": 95.0,
+    "shear_stiffness": 41.79999923706055,
+    "bending_damping": 0.6000000238418579,
+    "tension_damping": 8.0,
+    "compression_damping": 8.0,
+    "shear_damping": 6.0,
+    "wind_weight": 0.3799999952316284
+  },
+  "rubric": {
+    "score": 25,
+    "checks": {
+      "roots": true,
+      "positive": false,
+      "negative": false,
+      "lag": false
+    },
+    "root_drift_BU": 0.0,
+    "positive_mean_BU": -0.0006914931582286954,
+    "negative_mean_BU": -0.0001691862797507873,
+    "input_negative": 48,
+    "three_frame_crossing": null,
+    "lag_frames": null,
+    "peak_adjacent_distance_BU": 0.14677077531814575
+  },
+  "integrity": {
+    "anchor_and_binding": true,
+    "consistent_bake": true
+  },
+  "max_errors": {
+    "hair_root_max_BU": 2.4073563054116676e-07,
+    "binding_error_BU": 0.0,
+    "witness_error_BU": 0.0,
+    "wind_dial_error": 1.1389465370825747e-07,
+    "tip_dial_error": 4.6100467432190484e-10
+  },
+  "rebake_max_tip_delta_BU": null,
+  "passed": false
+}

@@ -1,0 +1,58 @@
+{
+  "model_sha256": "b0871cdc2e197a2a958ef10e3f4fc87ff774068aaecd4f78af0d1f71dbcfd39b",
+  "blender": "5.3.1",
+  "width": 1920,
+  "samples": 88,
+  "frames": [
+    {
+      "camera": "A",
+      "frame": 36,
+      "field": 850.0,
+      "tip_x": 0.14274993538856506,
+      "cage_sha256": "e8f91c0be398720e1346206cbd238283df336db74346d7f73575fb90fef9b97f",
+      "groom_sha256": "aecd6c8a539bfc7fe7ec37a76a5fac520bfcce05234929484b7b04a46e5a07f0",
+      "image": "CC07_A_036.png",
+      "png_sha256": "debb461d28b2e0187a1c5a7b8bf8500cc6b05a384027cb6638ddaecea2dc6ecc"
+    },
+    {
+      "camera": "A",
+      "frame": 51,
+      "field": -2380.0,
+      "tip_x": 0.2058761715888977,
+      "cage_sha256": "a6edd1855017ff968464c7c087471e3477455c600f33b99f46e3d4d6c58ff3f9",
+      "groom_sha256": "69e3281d159ed7b341a41720dd0d6675fb080a6f9f4230890a78859e2e81bbfc",
+      "image": "CC07_A_051.png",
+      "png_sha256": "312f30f5f0e219bb1cb37f814377360377b1e4556cd72501d2825d95a7893e35"
+    },
+    {
+      "camera": "A",
+      "frame": 87,
+      "field": -2380.0,
+      "tip_x": -0.3533746898174286,
+      "cage_sha256": "485b138aed74ccb69004249b648c71599d41bda4323f90f83dae48f1addb681e",
+      "groom_sha256": "027285f0e815c235d2e2cec3f237a4feaf6481888aaf9520ef2bd87f97bbfc9f",
+      "image": "CC07_A_087.png",
+      "png_sha256": "ddbaf69e1a296e2c257ca75a251fd38e8e5857a87e2f0f28ccaaa498e0b2772e"
+    },
+    {
+      "camera": "B",
+      "frame": 1,
+      "field": 0.0,
+      "tip_x": 0.0016179144149646163,
+      "cage_sha256": "1a3214907fccf4bfe55702cf3cdeb6af1afbe03a32879b34e94a445ad0bbf76a",
+      "groom_sha256": "115786687bf8e1d99fa4e2666f795554eed97951a243061cd1f3c901c06c7f05",
+      "image": "CC07_B_001.png",
+      "png_sha256": "114d1897f368425cc09b99bb9b5846b3c67c625f63ff203d736d1aa56908918d"
+    },
+    {
+      "camera": "C",
+      "frame": 38,
+      "field": 850.0,
+      "tip_x": 0.15659768879413605,
+      "cage_sha256": "844b2064285ef664e8453b0ada274a1700a9cba87caa96438c215e00e8a56768",
+      "groom_sha256": "d5c8ddbfa37f8355e4fc3b7eab5ffd32d1f310fc21219e4b3cb44d5ba862b340",
+      "image": "CC07_C_038.png",
+      "png_sha256": "e97a83520d6330843482b72d97aa78096f88b03b2df0e9c80ed7b9c588e1b7ae"
+    }
+  ]
+}
